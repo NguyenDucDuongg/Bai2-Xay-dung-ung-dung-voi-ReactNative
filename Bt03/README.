@@ -1,0 +1,23 @@
+# Bài tập 3: Xây dựng giao diện ứng dụng bán hàng ProductApp
+
+## 1. Giới thiệu
+ProductApp là ứng dụng bán thiết bị công nghệ, hiển thị thông tin các sản phẩm như tên, hình ảnh, giá bán và mô tả.
+
+## 2. Chức năng
+- Hiển thị ít nhất 6 sản phẩm.
+- Mỗi sản phẩm có hình ảnh, tên, giá và mô tả.
+- Sử dụng component ProductCard để hiển thị sản phẩm.
+- Sử dụng FlatList để kết xuất danh sách.
+
+## 3. Công nghệ sử dụng
+- React Native
+- Expo Snack
+- JavaScript
+
+## 4. Link ứng dụng Expo
+[ProductApp](DÁN_LINK_EXPO_SNACK_VÀO_ĐÂY)
+
+## 5. Code và hình ảnh kết quả
+- Code component ProductCard.
+- Code hiển thị danh sách sản phẩm.
+- Hình ảnh giao diện ứng dụng sau khi hoàn thành.
