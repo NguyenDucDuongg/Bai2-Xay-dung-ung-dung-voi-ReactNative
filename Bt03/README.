@@ -1,6 +1,6 @@
 # Bài tập 3: Xây dựng giao diện ứng dụng bán hàng ProductApp
 
-## 1. Giới thiệu
+## 1. Giới 
 ProductApp là ứng dụng bán thiết bị công nghệ, hiển thị thông tin các sản phẩm như tên, hình ảnh, giá bán và mô tả.
 
 ## 2. Chức năng
@@ -15,9 +15,16 @@ ProductApp là ứng dụng bán thiết bị công nghệ, hiển thị thông 
 - JavaScript
 
 ## 4. Link ứng dụng Expo
-[ProductApp](DÁN_LINK_EXPO_SNACK_VÀO_ĐÂY)
+https://snack.expo.dev/@nguyenducduong/bai2-bt02
 
 ## 5. Code và hình ảnh kết quả
-- Code component ProductCard.
-- Code hiển thị danh sách sản phẩm.
-- Hình ảnh giao diện ứng dụng sau khi hoàn thành.
+-Ảnh Trang chủ:
+
+
+-Ảnh Danh mục:
+
+-Ảnh Yêu thích:
+
+Ảnh Giỏ hàng:
+
+-Ảnh Tài khoản:
