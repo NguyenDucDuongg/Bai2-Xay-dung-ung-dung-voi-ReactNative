@@ -15,7 +15,7 @@ ProductApp là ứng dụng bán thiết bị công nghệ, hiển thị thông 
 - JavaScript
 
 ## 4. Link ứng dụng Expo
-https://snack.expo.dev/@nguyenducduong/bai2-Bt03
+https://snack.expo.dev/@nguyenducduong/bai2-bt03
 
 ## 5. Code và hình ảnh kết quả
 -Ảnh Trang chủ:
