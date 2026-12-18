@@ -18,7 +18,7 @@
 - Expo Snack
 
 ## 4. Link ứng dụng
-[- Expo Snack: (Dán link ứng dụng tại đây)](https://snack.expo.dev/@nguyenducduong/bai2-bt06)
+https://snack.expo.dev/@nguyenducduong/bai2-bt06
 
 ## 5. Hình ảnh kết quả
 - Giao diện chính của ứng dụng:<img width="198" height="355" alt="image" src="https://github.com/user-attachments/assets/44bbadac-6605-46cc-b7e3-561a0da0aa26" />
